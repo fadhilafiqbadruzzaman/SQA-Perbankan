@@ -15,3 +15,9 @@
 
 // Import commands.js using ES2015 syntax:
 import './commands'
+
+// Mencegah bug RangeError "offset is out of range" pada cy.screenshot()
+// saat dijalankan melalui Cypress GUI (cypress open) di Windows dengan Display Scaling 125%/150%
+Cypress.Screenshot.defaults({
+  capture: Cypress.config('isInteractive') ? 'runner' : 'fullPage',
+})

@@ -1,3 +1,15 @@
-node_modules/ 
-cypress/videos/ 
-videos/ 
+# Dependencies
+node_modules/
+cypress/node_modules/
+
+# Cypress artifacts
+cypress/videos/
+cypress/screenshots/
+videos/
+
+# Environment
+.env
+.env.*
+
+# Generated files
+struktur-project.txt
